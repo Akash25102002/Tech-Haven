@@ -69,7 +69,7 @@ const start = async (): Promise<void> => {
   await ensureMongo()
 
   await payload.init({
-    secret: process.env.PAYLOAD_SECRET || '',
+    secret: process.env.PAYLOAD_SECRET || '712kjbkuh87234sflj98713b_dev_secret_key_12345',
     express: app,
     onInit: () => {
       payload.logger.info(`Payload Admin URL: ${payload.getAdminURL()}`)
